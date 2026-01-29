@@ -1,0 +1,7 @@
+{
+  "name": "GastronomyAI - Your Global Food Encyclopedia",
+  "description": "Discover nutrition facts, history, recipes, and health benefits of any food item using advanced Gemini AI. Identify food via images or text search.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
